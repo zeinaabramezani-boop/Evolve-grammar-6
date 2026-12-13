@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="google" content="notranslate">
+<title>Evolve 3 - Unit 6 Grammar Exam | Ms. Ramezanzadeh</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+input{user-select:text;-webkit-user-select:text}
+body{margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:#f4f6f9;color:#1e293b;line-height:1.65}
+.wrap{max-width:800px;margin:20px auto;padding:0 14px}
+.card{background:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 14px rgba(0,0,0,.07);border:1px solid #e2e8f0}
+.head{text-align:center;border-bottom:2px solid #1e3a5f;padding-bottom:14px;margin-bottom:20px}
+.head h1{margin:0;font-size:1.35rem;color:#1e3a5f}
+.head p{margin:5px 0 0;font-weight:600;color:#475569;font-size:.92rem}
+.bar{position:sticky;top:0;z-index:99;background:#1e3a5f;color:#fff;padding:10px 16px;border-radius:10px;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.timer{font-size:1.1rem;font-weight:800;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:6px}
+.warn-red{background:#dc2626!important}
+.sec{background:#f1f5f9;border-left:4px solid #1e3a5f;padding:8px 12px;font-weight:700;color:#1e3a5f;margin:22px 0 14px}
+.q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #e2e8f0}
+.qt{font-weight:600;margin-bottom:8px}
+.opt{display:block;padding:9px 12px;margin:6px 0;border:1px solid #cbd5e1;border-radius:8px;cursor:pointer;background:#fff}
+.opt input{margin-right:8px}
+.txt{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;margin-top:6px;font-family:inherit}
+.inline-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+@media(max-width:520px){.inline-grid{grid-template-columns:1fr}}
+.btn{background:#1e3a5f;color:#fff;border:none;padding:14px;border-radius:8px;font-size:1.05rem;font-weight:700;cursor:pointer;width:100%;margin-top:16px}
+.btn:disabled{background:#94a3b8}
+.hide{display:none!important}
+.pill{display:inline-block;background:#dcfce7;color:#166534;border:1px solid #86efac;padding:8px 18px;border-radius:99px;font-weight:700;margin:12px 0}
+.pill.lock{background:#fee2e2;color:#991b1b;border-color:#fca5a5}
+.rst{margin-top:24px;background:transparent;color:#94a3b8;border:1px solid #e2e8f0;padding:6px 12px;border-radius:6px;font-size:.8rem;cursor:pointer}
+</style>
+</head>
+<body oncontextmenu="return false;">
+<div class="wrap">
+
+  <!-- START SCREEN -->
+  <div id="pStart" class="card">
+    <div class="head">
+      <h1>EVOLVE 3 — UNIT 6 GRAMMAR EXAM (Impact)</h1>
+      <p>Teacher: Ms. Ramezanzadeh • Level: Pre-Intermediate / B1</p>
+    </div>
+    <ul style="padding-left:18px;color:#334155;margin-bottom:18px">
+      <li><strong>Open in Chrome or Safari</strong> (do not open inside Bale).</li>
+      <li>Total Grammar Time: <strong>12 Minutes</strong> | <strong>10 Questions</strong> (<strong>5 Points</strong> — 0.5 each).</li>
+      <li><strong>Strict Anti-Cheat:</strong> Once you click Start, closing or refreshing this page will immediately lock your exam.</li>
+      <li>Do not switch tabs or leave this page during the exam (warnings are recorded).</li>
+    </ul>
+    <label for="sName" style="font-weight:700">Enter Your Full Name (English):</label>
+    <input type="text" id="sName" class="txt" placeholder="e.g., Sara Ahmadi" autocomplete="off">
+    <p id="err" style="color:#dc2626;font-size:.9rem;display:none">Please enter your full name first.</p>
+    <button type="button" id="btnStart" class="btn" onclick="startNow()">Start Grammar Exam</button>
+    <div id="codeCheck" style="margin-top:12px;text-align:center;font-size:.78rem;color:#94a3b8">Checking script...</div>
+  </div>
+
+  <!-- EXAM SCREEN -->
+  <div id="pExam" class="hide">
+    <div class="bar">
+      <div>
+        <div style="font-size:.8rem;opacity:.9">Teacher: Ms. Ramezanzadeh</div>
+        <div id="showName" style="font-weight:700"></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <span id="wBadge" style="font-size:.8rem;background:rgba(255,255,255,.15);padding:4px 8px;border-radius:6px">Warnings: 0</span>
+        <div class="timer" id="tBox">12:00</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <!-- PART A -->
+      <div class="sec">A) Choose the correct word to complete each sentence (2.5 Points):</div>
+
+      <div class="q">
+        <div class="qt">1. There is ________ traffic on the main road between 5:00 p.m. and 7:00 p.m.!</div>
+        <label class="opt"><input type="radio" name="q1" value="A"> A) so many</label>
+        <label class="opt"><input type="radio" name="q1" value="B"> B) so much</label>
+        <label class="opt"><input type="radio" name="q1" value="C"> C) several</label>
+      </div>
+
+      <div class="q">
+        <div class="qt">2. We picked up ________ plastic bottles on the beach—only four or five.</div>
+        <label class="opt"><input type="radio" name="q2" value="A"> A) a few</label>
+        <label class="opt"><input type="radio" name="q2" value="B"> B) a little</label>
+        <label class="opt"><input type="radio" name="q2" value="C"> C) very little</label>
+      </div>
+
+      <div class="q">
+        <div class="qt">3. ________ of my neighbors make noise at night. My neighborhood is completely quiet.</div>
+        <label class="opt"><input type="radio" name="q3" value="A"> A) Several</label>
+        <label class="opt"><input type="radio" name="q3" value="B"> B) A few</label>
+        <label class="opt"><input type="radio" name="q3" value="C"> C) None</label>
+      </div>
+
+      <div class="q">
+        <div class="qt">4. There is very ________ air pollution in this small mountain town, so the air is fresh.</div>
+        <label class="opt"><input type="radio" name="q4" value="A"> A) few</label>
+        <label class="opt"><input type="radio" name="q4" value="B"> B) little</label>
+        <label class="opt"><input type="radio" name="q4" value="C"> C) many</label>
+      </div>
+
+      <div class="q">
+        <div class="qt">5. Why are there ________ cars parked outside the stadium today?</div>
+        <label class="opt"><input type="radio" name="q5" value="A"> A) so many</label>
+        <label class="opt"><input type="radio" name="q5" value="B"> B) so much</label>
+        <label class="opt"><input type="radio" name="q5" value="C"> C) a little</label>
+      </div>
+
+      <!-- PART B -->
+      <div class="sec">B) Complete each conditional sentence with the correct form of the verbs in parentheses (2.5 Points):</div>
+
+      <div class="q">
+        <div class="qt">6. If people _______________ (drop) trash everywhere, the city _______________ (get) polluted.</div>
+        <div class="inline-grid">
+          <input type="text" id="q6a" class="txt" placeholder="First verb (drop)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+          <input type="text" id="q6b" class="txt" placeholder="Second verb (get)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt">7. When the air _______________ (be) clean, people _______________ (not / get) sick so easily.</div>
+        <div class="inline-grid">
+          <input type="text" id="q7a" class="txt" placeholder="First verb (be)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+          <input type="text" id="q7b" class="txt" placeholder="Second verb (not / get)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt">8. If factories _______________ (not / reduce) their smoke, the air quality _______________ (become) worse.</div>
+        <div class="inline-grid">
+          <input type="text" id="q8a" class="txt" placeholder="First verb (not / reduce)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+          <input type="text" id="q8b" class="txt" placeholder="Second verb (become)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt">9. When people _______________ (speak) calmly, everyone _______________ (listen) more carefully.</div>
+        <div class="inline-grid">
+          <input type="text" id="q9a" class="txt" placeholder="First verb (speak)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+          <input type="text" id="q9b" class="txt" placeholder="Second verb (listen)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+        </div>
+      </div>
+
+      <div class="q" style="border:none">
+        <div class="qt">10. If we _______________ (use) public transportation tomorrow, there _______________ (be) less traffic.</div>
+        <div class="inline-grid">
+          <input type="text" id="q10a" class="txt" placeholder="First verb (use)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+          <input type="text" id="q10b" class="txt" placeholder="Second verb (be)..." autocomplete="off" autocapitalize="off" spellcheck="false" onpaste="return false;">
+        </div>
+      </div>
+
+      <button type="button" id="btnSub" class="btn" onclick="submitNow(false)">Submit Grammar Exam</button>
+    </div>
+  </div>
+
+  <!-- RESULT / LOCKED SCREEN -->
+  <div id="pRes" class="card hide" style="text-align:center">
+    <div class="head">
+      <h1 id="rHead">GRAMMAR EXAM SUBMITTED</h1>
+      <p>Teacher: Ms. Ramezanzadeh • Evolve 3 (Unit 6)</p>
+    </div>
+    <div style="font-size:1.1rem;font-weight:700" id="rName"></div>
+    <div style="color:#64748b;font-size:.9rem" id="rTime"></div>
+    <div class="pill" id="rPill">Answers Recorded for Ms. Ramezanzadeh</div>
+    <p id="rMsg" style="margin-top:12px;color:#334155">Your Unit 6 Grammar Exam has been submitted. Please take a screenshot as backup.</p>
+    <button type="button" id="btnRst" class="rst" onclick="resetNow()">Teacher Reset</button>
+  </div>
+
+</div>
+
+<script>
+var URL_FORM  = "https://docs.google.com/forms/d/e/1FAIpQLSerhNF__VQBa4jT7EWjGnkPevEPsYLhK3nLnGVBwNe3HLurSA/formResponse";
+var E_NAME    = "entry.2069993678";
+var E_SCORE   = "entry.671535823";
+var E_DETAILS = "entry.1997951916";
+var E_WARN    = "entry.950762734";
+var E_TIME    = "entry.2059980751";
+
+var PIN   = "8787";
+var KEY   = "ramezanzadeh_evolve3_u6_grammar_final_v3";
+var TOTAL = 720;
+var rem   = 720;
+var tmr   = null;
+var warns = 0;
+var started = false;
+var done  = false;
+
+document.getElementById("codeCheck").textContent = "Code Status: Ready (Locked - v3)";
+
+function showEnd(name, time, text, locked) {
+  document.getElementById("pStart").classList.add("hide");
+  document.getElementById("pExam").classList.add("hide");
+  document.getElementById("pRes").classList.remove("hide");
+  document.getElementById("rName").textContent = "Student: " + name;
+  document.getElementById("rTime").textContent = (locked ? "Locked at: " : "Submitted: ") + time;
+  var pill = document.getElementById("rPill");
+  pill.textContent = text;
+  if (locked) {
+    document.getElementById("rHead").textContent = "EXAM LOCKED";
+    pill.classList.add("lock");
+    document.getElementById("rMsg").textContent = "You closed or refreshed the page after starting. Your attempt is locked. Contact Ms. Ramezanzadeh.";
+  } else {
+    document.getElementById("rHead").textContent = "GRAMMAR EXAM SUBMITTED";
+    pill.classList.remove("lock");
+    document.getElementById("rMsg").textContent = "Your Unit 6 Grammar Exam has been submitted. Please take a screenshot as backup.";
+  }
+}
+
+try {
+  var saved = localStorage.getItem(KEY);
+  if (saved) {
+    var obj = JSON.parse(saved);
+    if (obj.status === "submitted") {
+      showEnd(obj.name, obj.time, "Previously Submitted & Recorded", false);
+    } else {
+      showEnd(obj.name, obj.time, "Exam Locked (Page Closed or Refreshed)", true);
+    }
+  }
+} catch (e) {}
+
+function startNow() {
+  var n = document.getElementById("sName").value.trim();
+  if (n.length < 2) {
+    document.getElementById("err").style.display = "block";
+    return;
+  }
+  document.getElementById("err").style.display = "none";
+  document.getElementById("showName").textContent = "Student: " + n;
+  var now = new Date().toLocaleString();
+  try {
+    localStorage.setItem(KEY, JSON.stringify({ name: n, time: now, status: "started" }));
+  } catch (e) {}
+  started = true;
+  document.getElementById("pStart").classList.add("hide");
+  document.getElementById("pExam").classList.remove("hide");
+  tmr = setInterval(function () {
+    if (done) return;
+    rem--;
+    var m = Math.floor(rem / 60);
+    var s = rem % 60;
+    var box = document.getElementById("tBox");
+    box.textContent = (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+    if (rem <= 60) box.classList.add("warn-red");
+    if (rem <= 0) {
+      clearInterval(tmr);
+      submitNow(true);
+    }
+  }, 1000);
+}
+
+document.addEventListener("visibilitychange", function () {
+  if (started && !done && document.hidden) {
+    warns++;
+    document.getElementById("wBadge").textContent = "Warnings: " + warns;
+  }
+});
+
+function rv(name) {
+  var el = document.querySelector('input[name="' + name + '"]:checked');
+  return el ? el.value : "No Answer";
+}
+
+function tv(id) {
+  var v = document.getElementById(id).value.trim();
+  return v ? v : "-";
+}
+
+function norm(s) {
+  return (s || "").toLowerCase().replace(/[’'`.,!?]/g, "").replace(/\s+/g, " ").trim();
+}
+
+function inList(val, arr) {
+  var c = norm(val);
+  for (var i = 0; i < arr.length; i++) {
+    if (c === norm(arr[i])) return true;
+  }
+  return false;
+}
+
+function submitNow(auto) {
+  if (done) return;
+  if (!auto && !confirm("Are you sure you want to submit your Grammar Exam?")) return;
+  done = true;
+  clearInterval(tmr);
+
+  var sb = document.getElementById("btnSub");
+  sb.disabled = true;
+  sb.textContent = "Submitting...";
+
+  var n = document.getElementById("sName").value.trim();
+
+  var q1 = rv("q1"), q2 = rv("q2"), q3 = rv("q3"), q4 = rv("q4"), q5 = rv("q5");
+  var q6a = tv("q6a"), q6b = tv("q6b");
+  var q7a = tv("q7a"), q7b = tv("q7b");
+  var q8a = tv("q8a"), q8b = tv("q8b");
+  var q9a = tv("q9a"), q9b = tv("q9b");
+  var q10a = tv("q10a"), q10b = tv("q10b");
+
+  var ok1 = q1 === "B";
+  var ok2 = q2 === "A";
+  var ok3 = q3 === "C";
+  var ok4 = q4 === "B";
+  var ok5 = q5 === "A";
+
+  var ok6 = inList(q6a, ["drop"]) && inList(q6b, ["will get", "ll get"]);
+  var ok7 = inList(q7a, ["is"]) && inList(q7b, ["dont get", "do not get"]);
+  var ok8 = inList(q8a, ["dont reduce", "do not reduce"]) && inList(q8b, ["will become", "ll become"]);
+  var ok9 = inList(q9a, ["speak"]) && inList(q9b, ["listens"]);
+  var ok10 = inList(q10a, ["use"]) && inList(q10b, ["will be", "ll be"]);
+
+  var cnt = (ok1?1:0)+(ok2?1:0)+(ok3?1:0)+(ok4?1:0)+(ok5?1:0)+(ok6?1:0)+(ok7?1:0)+(ok8?1:0)+(ok9?1:0)+(ok10?1:0);
+  var pts = (cnt * 0.5).toFixed(1).replace(".0", "");
+
+  var sp = TOTAL - Math.max(rem, 0);
+  var sm = Math.floor(sp / 60), ss = sp % 60;
+  var tStr = (sm < 10 ? "0" : "") + sm + ":" + (ss < 10 ? "0" : "") + ss + (auto ? " (Auto)" : "");
+
+  var scoreStr = "Unit 6 Grammar: " + pts + " / 5 (" + cnt + "/10)";
+  var detStr = "[UNIT 6 GRAMMAR - Score: " + pts + "/5]\n" +
+    "Q1: " + q1 + (ok1 ? " (OK)" : " (Key: B)") + "\n" +
+    "Q2: " + q2 + (ok2 ? " (OK)" : " (Key: A)") + "\n" +
+    "Q3: " + q3 + (ok3 ? " (OK)" : " (Key: C)") + "\n" +
+    "Q4: " + q4 + (ok4 ? " (OK)" : " (Key: B)") + "\n" +
+    "Q5: " + q5 + (ok5 ? " (OK)" : " (Key: A)") + "\n" +
+    "Q6: " + q6a + " / " + q6b + (ok6 ? " (OK)" : " (Key: drop / will get)") + "\n" +
+    "Q7: " + q7a + " / " + q7b + (ok7 ? " (OK)" : " (Key: is / don't get)") + "\n" +
+    "Q8: " + q8a + " / " + q8b + (ok8 ? " (OK)" : " (Key: don't reduce / will become)") + "\n" +
+    "Q9: " + q9a + " / " + q9b + (ok9 ? " (OK)" : " (Key: speak / listens)") + "\n" +
+    "Q10: " + q10a + " / " + q10b + (ok10 ? " (OK)" : " (Key: use / will be)");
+
+  var fd = new URLSearchParams();
+  fd.append(E_NAME, n);
+  fd.append(E_SCORE, scoreStr);
