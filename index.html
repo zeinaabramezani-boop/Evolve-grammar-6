@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Evolve 3 - Unit 6 Grammar Exam | Ms. Ramezanzadeh</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+input{user-select:text;-webkit-user-select:text}
+body{margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:#f4f6f9;color:#1e293b;line-height:1.6}
+.wrap{max-width:780px;margin:18px auto;padding:0 12px}
+.card{background:#fff;border-radius:12px;padding:22px;box-shadow:0 4px 12px rgba(0,0,0,.07);border:1px solid #e2e8f0}
+.head{text-align:center;border-bottom:2px solid #1e3a5f;padding-bottom:12px;margin-bottom:18px}
+.head h1{margin:0;font-size:1.3rem;color:#1e3a5f}
+.head p{margin:4px 0 0;font-weight:600;color:#475569;font-size:.9rem}
+.bar{position:sticky;top:0;z-index:99;background:#1e3a5f;color:#fff;padding:10px 14px;border-radius:10px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.timer{font-size:1.05rem;font-weight:800;background:rgba(255,255,255,.18);padding:4px 10px;border-radius:6px}
+.red{background:#dc2626!important}
+.sec{background:#f1f5f9;border-left:4px solid #1e3a5f;padding:7px 11px;font-weight:700;color:#1e3a5f;margin:20px 0 12px}
+.q{margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #e2e8f0}
+.qt{font-weight:600;margin-bottom:7px}
+.tag{font-size:.82rem;font-weight:500;color:#64748b}
+.opt{display:block;padding:8px 11px;margin:5px 0;border:1px solid #cbd5e1;border-radius:8px;cursor:pointer}
+.opt input{margin-right:8px}
+.txt{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;margin-top:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+.btn{background:#1e3a5f;color:#fff;border:none;padding:13px;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;width:100%;margin-top:14px}
+.hide{display:none!important}
+.pill{display:inline-block;background:#dcfce7;color:#166534;border:1px solid #86efac;padding:7px 16px;border-radius:99px;font-weight:700;font-size:.88rem;margin:10px 0}
+.pill.lock{background:#fee2e2;color:#991b1b;border-color:#fca5a5}
+.ans-box{text-align:left;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:14px 16px;margin-top:14px;font-size:.92rem;line-height:1.8}
+.ans-row{border-bottom:1px dashed #e2e8f0;padding:3px 0}
+.ans-row:last-child{border-bottom:none}
+.rst{margin-top:20px;background:transparent;color:#94a3b8;border:1px solid #e2e8f0;padding:5px 11px;border-radius:6px;font-size:.78rem;cursor:pointer}
+</style>
+</head>
+<body oncontextmenu="return false;">
+<div class="wrap">
+  <div id="pStart" class="card">
+    <div class="head">
+      <h1>EVOLVE 3 — UNIT 6 GRAMMAR EXAM (Impact)</h1>
+      <p>Teacher: Ms. Ramezanzadeh • Level: Pre-Intermediate / B1</p>
+    </div>
+    <ul style="padding-left:18px;color:#334155;margin-bottom:16px">
+      <li><strong>Open in Chrome or Safari</strong> (do not open inside Bale).</li>
+      <li>Time: <strong>12 Minutes</strong> | <strong>10 Questions</strong> (<strong>5 Points</strong> — 0.5 each).</li>
+      <li><strong>Strict Anti-Cheat:</strong> Once you click Start, closing or refreshing this page will immediately lock your exam.</li>
+    </ul>
+    <label for="sName" style="font-weight:700">Enter Your Full Name (English):</label>
+    <input type="text" id="sName" class="txt" placeholder="e.g., Sara Ahmadi" autocomplete="off">
+    <p id="err" style="color:#dc2626;font-size:.88rem;display:none">Please enter your full name first.</p>
+    <button type="button" id="btnStart" class="btn" onclick="startNow()">Start Grammar Exam</button>
+    <div id="codeCheck" style="margin-top:10px;text-align:center;font-size:.76rem;color:#94a3b8">Checking script...</div>
+  </div>
+
+  <div id="pExam" class="hide">
+    <div class="bar">
+      <div><div style="font-size:.78rem;opacity:.9">Teacher: Ms. Ramezanzadeh</div><div id="showName" style="font-weight:700"></div></div>
+      <div style="display:flex;align-items:center;gap:8px"><span id="wBadge" style="font-size:.78rem;background:rgba(255,255,255,.15);padding:4px 8px;border-radius:6px">Warnings: 0</span><div class="timer" id="tBox">12:00</div></div>
+    </div>
+    <div class="card">
+      <div class="sec">A) Choose the correct word (2.5 Points):</div>
+      <div class="q"><div class="qt">1. There is ________ traffic on the main road between 5:00 p.m. and 7:00 p.m.!</div><label class="opt"><input type="radio" name="q1" value="A) so many"> A) so many</label><label class="opt"><input type="radio" name="q1" value="B) so much"> B) so much</label><label class="opt"><input type="radio" name="q1" value="C) several"> C) several</label></div>
+      <div class="q"><div class="qt">2. We picked up ________ plastic bottles on the beach—only four or five.</div><label class="opt"><input type="radio" name="q2" value="A) a few"> A) a few</label><label class="opt"><input type="radio" name="q2" value="B) a little"> B) a little</label><label class="opt"><input type="radio" name="q2" value="C) very little"> C) very little</label></div>
+      <div class="q"><div class="qt">3. ________ of my neighbors make noise at night. My neighborhood is completely quiet.</div><label class="opt"><input type="radio" name="q3" value="A) Several"> A) Several</label><label class="opt"><input type="radio" name="q3" value="B) A few"> B) A few</label><label class="opt"><input type="radio" name="q3" value="C) None"> C) None</label></div>
+      <div class="q"><div class="qt">4. There is very ________ air pollution in this small mountain town, so the air is fresh.</div><label class="opt"><input type="radio" name="q4" value="A) few"> A) few</label><label class="opt"><input type="radio" name="q4" value="B) little"> B) little</label><label class="opt"><input type="radio" name="q4" value="C) many"> C) many</label></div>
+      <div class="q"><div class="qt">5. Why are there ________ cars parked outside the stadium today?</div><label class="opt"><input type="radio" name="q5" value="A) so many"> A) so many</label><label class="opt"><input type="radio" name="q5" value="B) so much"> B) so much</label><label class="opt"><input type="radio" name="q5" value="C) a little"> C) a little</label></div>
+
+      <div class="sec">B) Complete each conditional sentence with the correct verb form (2.5 Points):</div>
+      <div class="q"><div class="qt">6. If people _______________ (drop) trash everywhere, the city _______________ (get) polluted. <span class="tag">(Future Real Conditional)</span></div><div class="grid"><input type="text" id="q6a" class="txt" placeholder="First blank..." autocomplete="off" onpaste="return false;"><input type="text" id="q6b" class="txt" placeholder="Second blank..." autocomplete="off" onpaste="return false;"></div></div>
+      <div class="q"><div class="qt">7. When the air _______________ (be) clean, people _______________ (not / get) sick so easily. <span class="tag">(Present Real Conditional)</span></div><div class="grid"><input type="text" id="q7a" class="txt" placeholder="First blank..." autocomplete="off" onpaste="return false;"><input type="text" id="q7b" class="txt" placeholder="Second blank..." autocomplete="off" onpaste="return false;"></div></div>
+      <div class="q"><div class="qt">8. If factories _______________ (not / reduce) their smoke, the air quality _______________ (become) worse. <span class="tag">(Future Real Conditional)</span></div><div class="grid"><input type="text" id="q8a" class="txt" placeholder="First blank..." autocomplete="off" onpaste="return false;"><input type="text" id="q8b" class="txt" placeholder="Second blank..." autocomplete="off" onpaste="return false;"></div></div>
+      <div class="q"><div class="qt">9. When people _______________ (speak) calmly, everyone _______________ (listen) more carefully. <span class="tag">(Present Real Conditional)</span></div><div class="grid"><input type="text" id="q9a" class="txt" placeholder="First blank..." autocomplete="off" onpaste="return false;"><input type="text" id="q9b" class="txt" placeholder="Second blank..." autocomplete="off" onpaste="return false;"></div></div>
+      <div class="q" style="border:none"><div class="qt">10. If we _______________ (use) public transportation tomorrow, there _______________ (be) less traffic. <span class="tag">(Future Real Conditional)</span></div><div class="grid"><input type="text" id="q10a" class="txt" placeholder="First blank..." autocomplete="off" onpaste="return false;"><input type="text" id="q10b" class="txt" placeholder="Second blank..." autocomplete="off" onpaste="return false;"></div></div>
+
+      <button type="button" id="btnSub" class="btn" onclick="submitNow(false)">Submit Grammar Exam</button>
+    </div>
+  </div>
+
+  <div id="pRes" class="card hide" style="text-align:center">
+    <div class="head"><h1 id="rHead">GRAMMAR EXAM SUBMITTED</h1><p>Teacher: Ms. Ramezanzadeh • Evolve 3 (Unit 6)</p></div>
+    <div style="font-size:1.15rem;font-weight:800;color:#0f172a" id="rName"></div>
+    <div style="color:#64748b;font-size:.88rem;margin-top:2px" id="rMeta"></div>
+    <div class="pill" id="rPill">Take a screenshot &amp; send it to Ms. Ramezanzadeh</div>
+    <p id="rMsg" style="margin-top:8px;color:#334155;font-size:.9rem">Your answers are recorded below. Please take a full screenshot of this page and send it to Ms. Ramezanzadeh for grading.</p>
+    <div id="ansBox" class="ans-box"></div>
+    <button type="button" id="btnRst" class="rst" onclick="resetNow()">Teacher Reset</button>
+  </div>
+</div>
+
+<script>
+var PIN="8787",KEY="rz_e3_u6_gram_screen_v7",TOTAL=720,rem=720,tmr=null,warns=0,started=false,done=false;
+document.getElementById("codeCheck").textContent="Code Status: Ready (Screenshot Mode - v7)";
+
+function showLocked(n,t){
+  document.getElementById("pStart").classList.add("hide");
+  document.getElementById("pExam").classList.add("hide");
+  document.getElementById("pRes").classList.remove("hide");
+  document.getElementById("rHead").textContent="EXAM LOCKED";
+  document.getElementById("rName").textContent="Student: "+n;
+  document.getElementById("rMeta").textContent="Locked at: "+t;
+  document.getElementById("ansBox").classList.add("hide");
+  var p=document.getElementById("rPill");p.textContent="Exam Locked (Page Closed or Refreshed)";p.classList.add("lock");
+  document.getElementById("rMsg").textContent="You closed or refreshed the page after starting. Your attempt is locked. Contact Ms. Ramezanzadeh.";
+}
+
+function showSubmitted(o){
+  document.getElementById("pStart").classList.add("hide");
+  document.getElementById("pExam").classList.add("hide");
+  document.getElementById("pRes").classList.remove("hide");
+  document.getElementById("rHead").textContent="GRAMMAR EXAM SUBMITTED";
+  document.getElementById("rName").textContent="Student: "+o.name;
+  document.getElementById("rMeta").textContent="Submitted: "+o.time+" | Duration: "+o.dur+" | Warnings: "+o.warns;
+  var p=document.getElementById("rPill");p.textContent="Take a screenshot & send to Ms. Ramezanzadeh";p.classList.remove("lock");
+  document.getElementById("ansBox").classList.remove("hide");
+  document.getElementById("ansBox").innerHTML=o.html;
+}
+
+try{
+  var sv=localStorage.getItem(KEY);
+  if(sv){
+    var o=JSON.parse(sv);
+    if(o.status==="submitted")showSubmitted(o);
+    else showLocked(o.name,o.time);
+  }
+}catch(e){}
+
+function startNow(){
+  var n=document.getElementById("sName").value.trim();
+  if(n.length<2){document.getElementById("err").style.display="block";return;}
+  document.getElementById("err").style.display="none";
+  document.getElementById("showName").textContent="Student: "+n;
+  try{localStorage.setItem(KEY,JSON.stringify({name:n,time:new Date().toLocaleString(),status:"started"}));}catch(e){}
+  started=true;
+  document.getElementById("pStart").classList.add("hide");
+  document.getElementById("pExam").classList.remove("hide");
+  tmr=setInterval(function(){
+    if(done)return;
+    rem--;
+    var m=Math.floor(rem/60),s=rem%60,b=document.getElementById("tBox");
+    b.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s;
+    if(rem<=60)b.classList.add("red");
+    if(rem<=0){clearInterval(tmr);submitNow(true);}
+  },1000);
+}
+
+document.addEventListener("visibilitychange",function(){
+  if(started&&!done&&document.hidden){
+    warns++;
+    document.getElementById("wBadge").textContent="Warnings: "+warns;
+  }
+});
+
+function rv(nm){var e=document.querySelector('input[name="'+nm+'"]:checked');return e?e.value:"No Answer";}
+function tv(id){var v=document.getElementById(id).value.trim();return v?v.replace(/</g,"&lt;").replace(/>/g,"&gt;"):"—";}
+
+function submitNow(auto){
+  if(done)return;
+  if(!auto&&!confirm("Are you sure you want to submit your Grammar Exam?"))return;
+  done=true;clearInterval(tmr);
+  var n=document.getElementById("sName").value.trim();
+  var rows=[
+    "<strong>1.</strong> "+rv("q1"),
+    "<strong>2.</strong> "+rv("q2"),
+    "<strong>3.</strong> "+rv("q3"),
+    "<strong>4.</strong> "+rv("q4"),
+    "<strong>5.</strong> "+rv("q5"),
+    "<strong>6.</strong> "+tv("q6a")+" &nbsp;/&nbsp; "+tv("q6b"),
+    "<strong>7.</strong> "+tv("q7a")+" &nbsp;/&nbsp; "+tv("q7b"),
+    "<strong>8.</strong> "+tv("q8a")+" &nbsp;/&nbsp; "+tv("q8b"),
+    "<strong>9.</strong> "+tv("q9a")+" &nbsp;/&nbsp; "+tv("q9b"),
+    "<strong>10.</strong> "+tv("q10a")+" &nbsp;/&nbsp; "+tv("q10b")
+  ];
+  var html="<div style='font-weight:700;color:#1e3a5f;margin-bottom:6px'>Recorded Answers (For Ms. Ramezanzadeh):</div>";
+  for(var i=0;i<rows.length;i++)html+="<div class='ans-row'>"+rows[i]+"</div>";
+  var sp=TOTAL-Math.max(rem,0);
+  var dur=(Math.floor(sp/60)<10?"0":"")+Math.floor(sp/60)+":"+(sp%60<10?"0":"")+(sp%60)+(auto?" (Auto)":"");
+  var ts=new Date().toLocaleString();
+  var obj={name:n,time:ts,dur:dur,warns:warns,html:html,status:"submitted"};
+  try{localStorage.setItem(KEY,JSON.stringify(obj));}catch(e){}
+  showSubmitted(obj);
+}
+
+function resetNow(){
+  var c=prompt("Enter Teacher Reset PIN:");
+  if(c===PIN){try{localStorage.removeItem(KEY);}catch(e){}location.reload();}
+  else if(c!==null)alert("Incorrect PIN.");
+}
+</script>
+</body>
+</html>
